@@ -1,14 +1,22 @@
+
+
 class Solution {
 public:
     int lengthOfLastWord(string s) {
-        int n = s.size(), len = 0;
+        int countLength=0;
+        int num=s.size();
+        int i=num-1;
 
-        int i = n - 1;
-        while(i >= 0 && s[i] == ' ') i--;
-        while( i >= 0 && s[i] != ' '){
-        len++;
-        i--;
+        while(i>=0 && s[i]==' '){
+            i--;
         }
-        return len;
-    }
+
+        while(i>=0 && s[i]!=' '){
+            countLength++;
+            i--;
+        }
+        return countLength;
+
+        
+            }
 };
