@@ -45,6 +45,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1002-find-common-characters](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1002-find-common-characters/) | Easy |
 | [1019-next-greater-node-in-linked-list](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
