@@ -187,6 +187,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3110-score-of-a-string](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/3110-score-of-a-string/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/3612-process-string-with-special-operations-i/) | Medium |
+| [3794-reverse-string-prefix](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/3794-reverse-string-prefix/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -274,6 +275,7 @@
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
+| [3794-reverse-string-prefix](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/3794-reverse-string-prefix/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
