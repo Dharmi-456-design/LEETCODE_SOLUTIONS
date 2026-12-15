@@ -395,6 +395,7 @@
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1971-find-if-path-exists-in-graph](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -419,6 +420,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0112-path-sum/) | Easy |
 | [0226-invert-binary-tree](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
+| [1971-find-if-path-exists-in-graph](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -592,4 +594,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0141-linked-list-cycle/) | Easy |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 <!---LeetCode Topics End-->
