@@ -62,6 +62,7 @@
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
@@ -98,6 +99,7 @@
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1995-count-special-quadruplets](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/1995-count-special-quadruplets/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2716-minimize-string-length](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/2716-minimize-string-length/) | Easy |
