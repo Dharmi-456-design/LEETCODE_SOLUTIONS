@@ -377,6 +377,7 @@
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
+| [0938-range-sum-of-bst](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -391,6 +392,7 @@
 | [0226-invert-binary-tree](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -405,6 +407,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
+| [0938-range-sum-of-bst](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -426,6 +429,7 @@
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
+| [0938-range-sum-of-bst](https://github.com/Dharmi-456-design/LEETCODE_SOLUTIONS/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
